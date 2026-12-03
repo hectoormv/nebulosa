@@ -158,8 +158,7 @@
 		},
 		"about": {
 			"version": "Version {{version}}",
-			"madeWith": "Made with",
-			"by": "by",
+			"createdBy": "Created by",
 			"authorTitle": "sehaz on GitHub",
 			"checking": "Checking...",
 			"available": "Update Available (v{{version}})",

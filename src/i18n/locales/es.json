@@ -158,8 +158,7 @@
 		},
 		"about": {
 			"version": "Versión {{version}}",
-			"madeWith": "Hecho con",
-			"by": "por",
+			"createdBy": "Creado por",
 			"authorTitle": "sehaz en GitHub",
 			"checking": "Buscando...",
 			"available": "Actualización disponible (v{{version}})",

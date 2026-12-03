@@ -82,8 +82,7 @@ export function AboutTab({
 				<h1 className="about-title">Nébula</h1>
 				<p className="about-version">{t("settings.about.version", { version: appVersion })}</p>
 				<p className="about-credit">
-					{t("settings.about.madeWith")} <span className="about-heart">❤️</span>{" "}
-					{t("settings.about.by")}{" "}
+					{t("settings.about.createdBy")}{" "}
 					<button
 						className="about-author"
 						onClick={() => openUrl("https://github.com/hectoormv")}

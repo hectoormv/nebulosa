@@ -153,8 +153,6 @@
     },
     "about": {
       "version": "Version {{version}}",
-      "madeWith": "Fait avec",
-      "by": "par",
       "authorTitle": "sehaz sur GitHub",
       "checking": "Vérification...",
       "available": "Mise à jour disponible (v{{version}})",

@@ -151,8 +151,6 @@
 		},
 		"about": {
 			"version": "Версия {{version}}",
-			"madeWith": "Сделано с",
-			"by": "от",
 			"authorTitle": "sehaz на GitHub",
 			"checking": "Проверка...",
 			"available": "Доступно обновление (v{{version}})",

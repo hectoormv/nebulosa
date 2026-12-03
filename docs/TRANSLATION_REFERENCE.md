@@ -208,8 +208,7 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | Reference key | English text |
 | --- | --- |
 | `settings.about.version` | Version {{version}} |
-| `settings.about.madeWith` | Made with |
-| `settings.about.by` | by |
+| `settings.about.createdBy` | Created by |
 | `settings.about.authorTitle` | sehaz on GitHub |
 | `settings.about.checking` | Checking... |
 | `settings.about.available` | Update Available (v{{version}}) |
