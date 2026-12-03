@@ -8,7 +8,7 @@ use tauri::{AppHandle, Emitter, Manager};
 use tauri_plugin_updater::UpdaterExt;
 
 /// Minimum time between background update checks. Manual checks bypass this.
-/// Nébula: hourly, so a new build pushed to GitHub shows up the same day.
+/// Nebulosa: hourly, so a new build pushed to GitHub shows up the same day.
 const CHECK_INTERVAL_SECS: i64 = 60 * 60;
 /// How often a running app re-checks GitHub for a new build.
 const PERIODIC_CHECK_SECS: u64 = 60 * 60;
@@ -18,7 +18,7 @@ const PERIODIC_CHECK_SECS: u64 = 60 * 60;
 /// routes (no update found / no badge).
 const CHECK_TIMEOUT_SECS: u64 = 60;
 /// A release must be at least this old before auto-update installs it.
-/// Nébula is a personal build, so new releases install right away.
+/// Nebulosa is a personal build, so new releases install right away.
 const MIN_AUTO_INSTALL_AGE_SECS: i64 = 0;
 /// Minimum time before an auto-install retries a version whose installer was
 /// already launched. Without it, a failed install would re-download and exit
@@ -300,7 +300,7 @@ async fn install_inner(app: &AppHandle) -> Result<(), String> {
 /// Startup entry point: always checks so the UI can show an update badge, and
 /// auto-installs only when the user enabled it and the release has aged.
 pub async fn run_startup_check(app: AppHandle) {
-    // Nébula: auto-update is on unless the user turned it off.
+    // Nebulosa: auto-update is on unless the user turned it off.
     let auto_update =
         crate::utils::get_setting_str(&app, "bloom-auto-update").as_deref() != Some("false");
 

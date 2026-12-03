@@ -79,7 +79,7 @@ export function AboutTab({
 					alt={t("ui.aboutTab.bloomLogo")}
 					draggable={false}
 				/>
-				<h1 className="about-title">Nébula</h1>
+				<h1 className="about-title">Nebulosa</h1>
 				<p className="about-version">{t("settings.about.version", { version: appVersion })}</p>
 				<p className="about-credit">
 					{t("settings.about.createdBy")}{" "}

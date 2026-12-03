@@ -1,9 +1,9 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Nebula",
+  "productName": "Nebulosa",
   "mainBinaryName": "bloom",
   "version": "1.0.0",
-  "identifier": "com.hvalles.nebula",
+  "identifier": "com.hvalles.nebulosa",
   "build": {
     "beforeDevCommand": "bun run dev",
     "devUrl": "http://localhost:1420",
@@ -109,7 +109,7 @@
     "copyright": "Copyright © 2026 Hvalles. Basado en Bloom © Sehajveer Singh (GPL-3.0)",
     "category": "Utility",
     "shortDescription": "Isla dinámica y dock para Windows",
-    "longDescription": "Nébula sustituye la barra de tareas de Windows por un dock y añade una isla con multimedia, controles rápidos y estado. Basado en Bloom (GPL-3.0).",
+    "longDescription": "Nebulosa sustituye la barra de tareas de Windows por un dock y añade una isla con multimedia, controles rápidos y estado. Basado en Bloom (GPL-3.0).",
     "windows": {
       "webviewInstallMode": {
         "type": "embedBootstrapper"
@@ -127,7 +127,7 @@
     "updater": {
       "active": true,
       "endpoints": [
-        "https://github.com/hectoormv/nebula/releases/latest/download/latest.json"
+        "https://github.com/hectoormv/nebulosa/releases/latest/download/latest.json"
       ],
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEFCNUFDNzM4RjgyMzI5N0UKUldSK0tTUDRPTWRhcXpkazM4SWRLeEhjWFJja3FPWjQ2Z2wrR3JnTUttak1rcVd0WmxrL3ZBQmwK"
     }

@@ -45,10 +45,10 @@
     },
     "general": {
       "language": "Langue",
-      "languageDesc": "Langue d’affichage de Nébula",
+      "languageDesc": "Langue d’affichage de Nebulosa",
       "languageSystem": "Langue du système",
       "launchAtLogin": "Lancer au démarrage de Windows",
-      "launchAtLoginDesc": "Ouvrir Nébula automatiquement",
+      "launchAtLoginDesc": "Ouvrir Nebulosa automatiquement",
       "updateIndicator": "Indicateur de mise à jour",
       "updateIndicatorDesc": "Afficher un point vert quand une mise à jour est disponible",
       "time24h": "Format 24 heures",
@@ -56,10 +56,10 @@
       "lowBattery": "Alerte de batterie faible",
       "lowBatteryDesc": "Se déclenche à {{percent}} %",
       "reset": "Rétablir les valeurs par défaut",
-      "resetDesc": "Rétablir tous les paramètres par défaut et redémarrer Nébula",
-      "restart": "Redémarrer Nébula",
+      "resetDesc": "Rétablir tous les paramètres par défaut et redémarrer Nebulosa",
+      "restart": "Redémarrer Nebulosa",
       "restartDesc": "Redémarrer tous les composants",
-      "quit": "Quitter Nébula",
+      "quit": "Quitter Nebulosa",
       "quitDesc": "Fermer complètement l’application",
       "languageFallbackDesc": "Le texte non traduit reste en anglais. Les traductions de la communauté peuvent être incomplètes."
     },
@@ -86,7 +86,7 @@
       "increaseScale": "Augmenter l’échelle"
     },
     "dock": {
-      "enabled": "Nébula Dock",
+      "enabled": "Nebulosa Dock",
       "enabledDesc": "Remplacer la barre des tâches Windows",
       "behavior": "Comportement",
       "behaviorDesc": "Choisir comment le Dock apparaît",
@@ -102,7 +102,7 @@
       "startIconDesc": "Choisir l’icône du bouton Démarrer du Dock",
       "startIconCustom": "Icône personnalisée",
       "startIconReset": "Rétablir l’icône par défaut",
-      "iconBloom": "Nébula",
+      "iconBloom": "Nebulosa",
       "iconColorful": "Colorée",
       "iconGolden": "Dorée",
       "iconOrange": "Orange",
@@ -143,11 +143,11 @@
     },
     "overlays": {
       "volume": "Indicateur de volume",
-      "volumeDesc": "Afficher le volume avec Nébula",
+      "volumeDesc": "Afficher le volume avec Nebulosa",
       "volumeEdge": "Afficher au survol du bord",
       "volumeEdgeDesc": "Glisse depuis le bord gauche",
       "brightness": "Indicateur de luminosité",
-      "brightnessDesc": "Afficher la luminosité avec Nébula",
+      "brightnessDesc": "Afficher la luminosité avec Nebulosa",
       "brightnessEdge": "Afficher au survol du bord",
       "brightnessEdgeDesc": "Glisse depuis le bord droit"
     },
@@ -156,7 +156,7 @@
       "authorTitle": "sehaz sur GitHub",
       "checking": "Vérification...",
       "available": "Mise à jour disponible (v{{version}})",
-      "upToDate": "Nébula est à jour",
+      "upToDate": "Nebulosa est à jour",
       "downloading": "Téléchargement de la mise à jour...",
       "installing": "Installation...",
       "noUpdates": "Aucune mise à jour trouvée",
@@ -175,11 +175,11 @@
       "importDesc": "Charger les paramètres depuis un fichier"
     },
     "dialogs": {
-      "resetTitle": "Rétablir les valeurs par défaut de Nébula",
-      "resetBody": "Tous les paramètres reviennent à leurs valeurs par défaut et Nébula redémarre. Les apps épinglées et les icônes personnalisées sont conservées.",
+      "resetTitle": "Rétablir les valeurs par défaut de Nebulosa",
+      "resetBody": "Tous les paramètres reviennent à leurs valeurs par défaut et Nebulosa redémarre. Les apps épinglées et les icônes personnalisées sont conservées.",
       "resetConfirm": "Réinitialiser et redémarrer",
-      "exportTitle": "Exporter les paramètres de Nébula",
-      "importTitle": "Importer les paramètres de Nébula"
+      "exportTitle": "Exporter les paramètres de Nebulosa",
+      "importTitle": "Importer les paramètres de Nebulosa"
     }
   },
   "dock": {
@@ -190,14 +190,14 @@
       "changeIcon": "Changer l’icône...",
       "resetIcon": "Réinitialiser l’icône",
       "addApp": "Ajouter une app au Dock...",
-      "bloomOptions": "Options de Nébula",
+      "bloomOptions": "Options de Nebulosa",
       "quitApp": "Quitter {{name}}"
     },
     "options": {
       "openSettings": "Ouvrir les paramètres",
-      "restart": "Redémarrer Nébula",
+      "restart": "Redémarrer Nebulosa",
       "clearIconCache": "Vider le cache des icônes",
-      "quit": "Quitter Nébula"
+      "quit": "Quitter Nebulosa"
     },
     "addApp": {
       "searchPlaceholder": "Rechercher des apps...",
@@ -265,8 +265,8 @@
       "energySaver": "Économiseur d’énergie : {{state}} — Cliquez pour ouvrir les paramètres",
       "systemTray": "Zone de notification",
       "notificationCenter": "Centre de notifications",
-      "bloomSettings": "Paramètres de Nébula",
-      "restartBloom": "Redémarrer Nébula",
+      "bloomSettings": "Paramètres de Nebulosa",
+      "restartBloom": "Redémarrer Nebulosa",
       "volume": "Volume",
       "brightness": "Luminosité"
     }
@@ -362,7 +362,7 @@
       "bluetoothIsOff": "Le Bluetooth est désactivé",
       "moreBluetoothSettings": "Plus de paramètres Bluetooth",
       "refreshAndTryAgain": "Actualiser et réessayer",
-      "bloomCanConnectHeadphonesAndSpeakersOnly": "Nébula ne peut connecter que des casques et des enceintes",
+      "bloomCanConnectHeadphonesAndSpeakersOnly": "Nebulosa ne peut connecter que des casques et des enceintes",
       "theDeviceDidnTAnswerInTime": "L’appareil n’a pas répondu à temps",
       "pairingWasCancelled": "L’association a été annulée",
       "couldnTPairWithThisDevice": "Impossible d’associer cet appareil",
@@ -405,8 +405,8 @@
       "theIsland": "L’Island",
       "theDock": "Le Dock",
       "default": "Par défaut : ",
-      "welcomeToBloom": "Bienvenue dans Nébula.",
-      "bloomMakesYourWindowsDesktopFeelAlive": "Nébula donne vie à votre bureau Windows.",
+      "welcomeToBloom": "Bienvenue dans Nebulosa.",
+      "bloomMakesYourWindowsDesktopFeelAlive": "Nebulosa donne vie à votre bureau Windows.",
       "meetTheIsland": "Découvrez l’Island.",
       "musicWidgetsAndQuickControlsTogetherAtTheTopOf": "Musique, widgets et commandes rapides, réunis en haut de votre écran.",
       "keepItInReach": "Gardez-la à portée de main.",
@@ -416,11 +416,11 @@
       "giveYourAppsSomeSpace": "Laissez vos apps respirer.",
       "chooseWhenYourDockStaysOnScreen": "Choisissez quand votre Dock reste à l’écran.",
       "aLittleLessInterruption": "Un peu moins d’interruptions.",
-      "bloomBringsVolumeAndBrightnessControlsToTheSidesOf": "Nébula place les commandes de volume et de luminosité sur les côtés de votre écran.",
+      "bloomBringsVolumeAndBrightnessControlsToTheSidesOf": "Nebulosa place les commandes de volume et de luminosité sur les côtés de votre écran.",
       "makeYourselfAtHome": "Faites comme chez vous.",
       "aFewSmallChoicesYourWay": "Quelques réglages, à votre goût.",
       "alreadyBlooming": "Tout est prêt.",
-      "bloomIsAlreadyWorkingGoOnTryItOut": "Nébula tourne déjà. Allez, essayez-le.",
+      "bloomIsAlreadyWorkingGoOnTryItOut": "Nebulosa tourne déjà. Allez, essayez-le.",
       "closeSetup": "Fermer la configuration",
       "dark": "Sombre",
       "light": "Clair",
@@ -444,8 +444,8 @@
       "useYourKeyboardControlsAsUsual": "Utilisez vos raccourcis clavier comme d’habitude.",
       "enableEdgeHoverInSettings": "Activez l’affichage au survol du bord dans les paramètres.",
       "openSettingsFromCommandCenter": "Ouvrez les paramètres depuis le Centre de contrôle.",
-      "orRightClickTheDockForBloomOptions": "Ou faites un clic droit sur le Dock pour accéder aux options de Nébula.",
-      "quitBloomToRestoreTheWindowsTaskbar": "Quittez Nébula pour rétablir la barre des tâches Windows.",
+      "orRightClickTheDockForBloomOptions": "Ou faites un clic droit sur le Dock pour accéder aux options de Nebulosa.",
+      "quitBloomToRestoreTheWindowsTaskbar": "Quittez Nebulosa pour rétablir la barre des tâches Windows.",
       "couldnTLoadSetupValue1": "Impossible de charger la configuration : {{value1}}",
       "couldnTFinishSetupPleaseTryAgainValue1": "Impossible de terminer la configuration. Veuillez réessayer. {{value1}}",
       "couldnTChangeAppearancePleaseTryAgainValue1": "Impossible de modifier l’apparence. Veuillez réessayer. {{value1}}",
@@ -525,7 +525,7 @@
       "videos": "Vidéos"
     },
     "aboutTab": {
-      "bloomLogo": "Logo de Nébula",
+      "bloomLogo": "Logo de Nebulosa",
       "exportFailedTryAgain": "Échec de l’exportation. Réessayez.",
       "importFailedCheckTheFileAndTryAgain": "Échec de l’importation. Vérifiez le fichier et réessayez."
     },
@@ -561,14 +561,14 @@
       "timeFormatAndUpdateStatusAsTheyAppearInThe": "Format de l’heure et état des mises à jour tels qu’ils apparaissent dans le Notch.",
       "batteryAlert": "Alerte de batterie",
       "theAlertThresholdControlsWhenTheLowBatteryPulseAppears": "Le seuil d’alerte détermine à quel niveau de batterie l’indicateur se met à clignoter.",
-      "yourCurrentThemeAppliedToBloomSActualNotchAnd": "Votre thème actuel appliqué au Notch et au Dock de Nébula.",
+      "yourCurrentThemeAppliedToBloomSActualNotchAnd": "Votre thème actuel appliqué au Notch et au Dock de Nebulosa.",
       "resting": "Au repos",
       "theSameCompactNotchShownOnYourDesktop": "Le même Notch compact que sur votre bureau.",
       "deviceAlert": "Alerte d’appareil",
-      "bloomSUsbAlertWakesTheNotchEvenWhenIt": "L’alerte USB de Nébula fait apparaître le Notch, même lorsqu’il est masqué.",
+      "bloomSUsbAlertWakesTheNotchEvenWhenIt": "L’alerte USB de Nebulosa fait apparaître le Notch, même lorsqu’il est masqué.",
       "musicControlsAppearWhenAPlayerIsActive": "Les commandes musicales apparaissent quand un lecteur est actif.",
-      "theBloomDockRisesFromTheBottomEdge": "Le Dock de Nébula monte depuis le bord inférieur.",
-      "bloomSVolumeHudSlidesInFromTheLeftEdge": "L’indicateur de volume de Nébula glisse depuis le bord gauche.",
+      "theBloomDockRisesFromTheBottomEdge": "Le Dock de Nebulosa monte depuis le bord inférieur.",
+      "bloomSVolumeHudSlidesInFromTheLeftEdge": "L’indicateur de volume de Nebulosa glisse depuis le bord gauche.",
       "theBrightnessHudAppearsOnTheRightEdge": "L’indicateur de luminosité apparaît sur le bord droit.",
       "musicModeIsOff": "Le mode musique est désactivé",
       "flashDrive": "Clé USB",
@@ -593,7 +593,7 @@
       "tabPreviews": "Aperçus : {{tab}}"
     },
     "generalTab": {
-      "welcomeToBloom": "Bienvenue dans Nébula",
+      "welcomeToBloom": "Bienvenue dans Nebulosa",
       "replaySetupAndTheQuickGuide": "Relancer la configuration et le guide rapide",
       "openSetup": "Ouvrir la configuration"
     },
@@ -614,7 +614,7 @@
       "layoutAndVisualEffects": "Disposition et effets visuels",
       "shelf": "Étagère",
       "keepItems": "Conserver les éléments",
-      "keepShelfItemsAfterBloomCloses": "Conserver les éléments de l’étagère après la fermeture de Nébula",
+      "keepShelfItemsAfterBloomCloses": "Conserver les éléments de l’étagère après la fermeture de Nebulosa",
       "chooseStatusWidgets": "Choisir les widgets d’état ",
       "arrangeWhatAppearsBesideTheClock": "Organisez ce qui apparaît à côté de l’horloge"
     },
@@ -624,7 +624,7 @@
     },
     "previewMediaPlayer": {
       "sampleTrack": "Morceau d’exemple",
-      "bloomPreview": "Aperçu de Nébula",
+      "bloomPreview": "Aperçu de Nebulosa",
       "nextTrack": "Morceau suivant",
       "anotherTrack": "Un autre morceau",
       "previousSampleTrack": "Morceau d’exemple précédent",
@@ -647,12 +647,12 @@
       "addAFolderToTheDock": "Ajouter un dossier au Dock"
     },
     "settings": {
-      "theEssentialsForHowBloomStartsAndRuns": "L’essentiel pour le démarrage et le fonctionnement de Nébula.",
-      "makeEverySurfaceFeelAtHomeOnYourDesktop": "Adaptez l’apparence de Nébula à votre bureau.",
+      "theEssentialsForHowBloomStartsAndRuns": "L’essentiel pour le démarrage et le fonctionnement de Nebulosa.",
+      "makeEverySurfaceFeelAtHomeOnYourDesktop": "Adaptez l’apparence de Nebulosa à votre bureau.",
       "chooseWhatAppearsAtTheTopOfYourScreen": "Choisissez ce qui apparaît en haut de votre écran.",
       "shapeTheTaskbarReplacementAroundYourWorkflow": "Adaptez le Dock à votre façon de travailler.",
       "keepQuickControlsVisibleOnlyWhenYouNeedThem": "Affichez les commandes rapides seulement quand vous en avez besoin.",
-      "connectYourAppsAndServicesToBloom": "Connectez vos apps et services à Nébula.",
+      "connectYourAppsAndServicesToBloom": "Connectez vos apps et services à Nebulosa.",
       "versionUpdatesAndYourSettingsData": "Version, mises à jour et gestion de vos paramètres.",
       "makeItYours": "À votre image",
       "changesCouldNotBeSavedYourSavedSettingsHaveBeen": "Les modifications n’ont pas pu être enregistrées. Vos paramètres enregistrés ont été restaurés.",
@@ -729,21 +729,21 @@
     "setup": "Configurer",
     "connect": "Connecter",
     "loading": "Chargement des intégrations…",
-    "verifyDescription": "Nébula marquera cette connexion comme vérifiée quand il recevra un événement.",
-    "allowHooks": "Autoriser les hooks de Nébula",
-    "reviewHooks": "Vérifiez les hooks de Nébula dans les paramètres de Codex ou utilisez /hooks dans la CLI.",
+    "verifyDescription": "Nebulosa marquera cette connexion comme vérifiée quand il recevra un événement.",
+    "allowHooks": "Autoriser les hooks de Nebulosa",
+    "reviewHooks": "Vérifiez les hooks de Nebulosa dans les paramètres de Codex ou utilisez /hooks dans la CLI.",
     "restartOpenCode": "Redémarrez OpenCode. Si vous utilisez le service partagé d’OpenCode 2, arrêtez-le avec opencode service stop, puis rouvrez OpenCode.",
     "restartDescription": "Redémarrez l’agent pour charger l’intégration.",
     "openCodex": "Ouvrir les paramètres de Codex",
     "sendPrompt": "Envoyer une nouvelle requête",
-    "watch": "Observez l’activité dans le Notch de Nébula.",
+    "watch": "Observez l’activité dans le Notch de Nebulosa.",
     "close": "Fermer",
     "previewSent": "Aperçu envoyé au Notch. Il attend que le Notch soit libre et que Windows autorise les notifications.",
     "disconnected": "{{agent}} déconnecté. Redémarrez l’agent pour appliquer le changement.",
     "setupLabel": "Configuration de {{agent}}",
     "verify": "Vérifier {{agent}}",
     "restart": "Redémarrer {{agent}}",
-    "configurationNote": "La connexion ajoute des hooks Nébula ou un plugin à la configuration utilisateur de votre agent. Les hooks existants sont conservés. Redémarrez l’agent après la connexion ou la déconnexion ; Codex demande aussi une vérification des hooks. Lancez une nouvelle requête après la configuration. « Tester le Notch » vérifie uniquement l’affichage de Nébula ; « Connecté » signifie que Nébula a reçu un événement de l’agent. Sessions Windows locales uniquement.",
+    "configurationNote": "La connexion ajoute des hooks Nebulosa ou un plugin à la configuration utilisateur de votre agent. Les hooks existants sont conservés. Redémarrez l’agent après la connexion ou la déconnexion ; Codex demande aussi une vérification des hooks. Lancez une nouvelle requête après la configuration. « Tester le Notch » vérifie uniquement l’affichage de Nebulosa ; « Connecté » signifie que Nebulosa a reçu un événement de l’agent. Sessions Windows locales uniquement.",
     "activityNote": "L’activité reste affichée dans le Notch pendant que votre agent travaille. Le logo et l’état sont à gauche, le temps écoulé à droite. Cliquez pour ouvrir votre panneau habituel du Notch. Un message de fin s’affiche pendant quatre secondes. Les requêtes, réponses et arguments d’outils ne sont jamais transmis. Lorsqu’une intervention est nécessaire, un badge reste affiché jusqu’à ce que vous le fermiez ou que le travail reprenne."
   },
   "agentActivity": {
@@ -766,7 +766,7 @@
     "agents": "Agents IA",
     "agentsDescription": "Suivez la progression de vos agents et recevez une notification quand ils ont besoin de vous.",
     "calendars": "Calendriers",
-    "calendarsDescription": "Intégrez votre emploi du temps à Nébula.",
+    "calendarsDescription": "Intégrez votre emploi du temps à Nebulosa.",
     "calendarPlanned": "Les connexions de calendrier sont prévues pour une prochaine mise à jour.",
     "planned": "Prévu"
   }

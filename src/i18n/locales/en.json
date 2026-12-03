@@ -45,10 +45,10 @@
 		},
 		"general": {
 			"language": "Language",
-			"languageDesc": "Nébula's display language",
+			"languageDesc": "Nebulosa's display language",
 			"languageSystem": "System default",
 			"launchAtLogin": "Launch at Login",
-			"launchAtLoginDesc": "Open Nébula automatically",
+			"launchAtLoginDesc": "Open Nebulosa automatically",
 			"updateIndicator": "Update Indicator",
 			"updateIndicatorDesc": "Show green dot when update available",
 			"time24h": "24-Hour Time",
@@ -61,10 +61,10 @@
 			"lowBattery": "Low Battery Alert",
 			"lowBatteryDesc": "Trigger at {{percent}}%",
 			"reset": "Reset to Defaults",
-			"resetDesc": "Restore all settings and restart Nébula",
-			"restart": "Restart Nébula",
+			"resetDesc": "Restore all settings and restart Nebulosa",
+			"restart": "Restart Nebulosa",
 			"restartDesc": "Reinitialize all components",
-			"quit": "Quit Nébula",
+			"quit": "Quit Nebulosa",
 			"quitDesc": "Exit application completely",
 			"languageFallbackDesc": "Untranslated text uses English. Community translations may be incomplete."
 		},
@@ -91,7 +91,7 @@
 			"increaseScale": "Increase Scale"
 		},
 		"dock": {
-			"enabled": "Nébula Dock",
+			"enabled": "Nebulosa Dock",
 			"enabledDesc": "Replace Windows taskbar",
 			"behavior": "Behavior",
 			"behaviorDesc": "Choose how the dock appears",
@@ -107,7 +107,7 @@
 			"startIconDesc": "Choose the dock start button icon",
 			"startIconCustom": "Custom icon",
 			"startIconReset": "Reset to default",
-			"iconBloom": "Nébula",
+			"iconBloom": "Nebulosa",
 			"iconColorful": "Fire",
 			"iconGolden": "Golden",
 			"iconOrange": "Red",
@@ -148,11 +148,11 @@
 		},
 		"overlays": {
 			"volume": "Volume HUD",
-			"volumeDesc": "Nébula volume overlay",
+			"volumeDesc": "Nebulosa volume overlay",
 			"volumeEdge": "Show on Edge Hover",
 			"volumeEdgeDesc": "Slide in from left edge",
 			"brightness": "Brightness HUD",
-			"brightnessDesc": "Nébula brightness overlay",
+			"brightnessDesc": "Nebulosa brightness overlay",
 			"brightnessEdge": "Show on Edge Hover",
 			"brightnessEdgeDesc": "Slide in from right edge"
 		},
@@ -162,7 +162,7 @@
 			"authorTitle": "sehaz on GitHub",
 			"checking": "Checking...",
 			"available": "Update Available (v{{version}})",
-			"upToDate": "Nébula is up to date",
+			"upToDate": "Nebulosa is up to date",
 			"downloading": "Downloading Update...",
 			"installing": "Installing...",
 			"noUpdates": "No updates found",
@@ -181,11 +181,11 @@
 			"importDesc": "Load settings from a file"
 		},
 		"dialogs": {
-			"resetTitle": "Reset Nébula to Defaults",
-			"resetBody": "All settings return to their defaults and Nébula restarts. Pinned apps and custom icons are kept.",
+			"resetTitle": "Reset Nebulosa to Defaults",
+			"resetBody": "All settings return to their defaults and Nebulosa restarts. Pinned apps and custom icons are kept.",
 			"resetConfirm": "Reset and Restart",
-			"exportTitle": "Export Nébula Settings",
-			"importTitle": "Import Nébula Settings"
+			"exportTitle": "Export Nebulosa Settings",
+			"importTitle": "Import Nebulosa Settings"
 		}
 	},
 	"dock": {
@@ -196,14 +196,14 @@
 			"changeIcon": "Change Icon...",
 			"resetIcon": "Reset Icon",
 			"addApp": "Add App to Dock...",
-			"bloomOptions": "Nébula Options",
+			"bloomOptions": "Nebulosa Options",
 			"quitApp": "Quit {{name}}"
 		},
 		"options": {
 			"openSettings": "Open Settings",
-			"restart": "Restart Nébula",
+			"restart": "Restart Nebulosa",
 			"clearIconCache": "Clear Icon Cache",
-			"quit": "Quit Nébula"
+			"quit": "Quit Nebulosa"
 		},
 		"addApp": {
 			"searchPlaceholder": "Search apps...",
@@ -272,8 +272,8 @@
 			"energySaver": "Energy Saver: {{state}} — Click to open Settings",
 			"systemTray": "System Tray",
 			"notificationCenter": "Notification Center",
-			"bloomSettings": "Nébula Settings",
-			"restartBloom": "Restart Nébula",
+			"bloomSettings": "Nebulosa Settings",
+			"restartBloom": "Restart Nebulosa",
 			"volume": "Volume",
 			"brightness": "Brightness"
 		}
@@ -371,7 +371,7 @@
 			"bluetoothIsOff": "Bluetooth is off",
 			"moreBluetoothSettings": "More Bluetooth settings",
 			"refreshAndTryAgain": "Refresh and try again",
-			"bloomCanConnectHeadphonesAndSpeakersOnly": "Nébula can connect headphones and speakers only",
+			"bloomCanConnectHeadphonesAndSpeakersOnly": "Nebulosa can connect headphones and speakers only",
 			"theDeviceDidnTAnswerInTime": "The device didn't answer in time",
 			"pairingWasCancelled": "Pairing was cancelled",
 			"couldnTPairWithThisDevice": "Couldn't pair with this device",
@@ -415,8 +415,8 @@
 			"theIsland": "The Island",
 			"theDock": "The Dock",
 			"default": "Default: ",
-			"welcomeToBloom": "Welcome to Nébula.",
-			"bloomMakesYourWindowsDesktopFeelAlive": "Nébula makes your Windows desktop feel alive.",
+			"welcomeToBloom": "Welcome to Nebulosa.",
+			"bloomMakesYourWindowsDesktopFeelAlive": "Nebulosa makes your Windows desktop feel alive.",
 			"meetTheIsland": "Meet the Island.",
 			"musicWidgetsAndQuickControlsTogetherAtTheTopOf": "Music, widgets and quick controls, together at the top of your screen.",
 			"keepItInReach": "Keep it in reach.",
@@ -426,11 +426,11 @@
 			"giveYourAppsSomeSpace": "Give your apps some space.",
 			"chooseWhenYourDockStaysOnScreen": "Choose when your Dock stays on screen.",
 			"aLittleLessInterruption": "A little less interruption.",
-			"bloomBringsVolumeAndBrightnessControlsToTheSidesOf": "Nébula brings volume and brightness controls to the sides of your screen.",
+			"bloomBringsVolumeAndBrightnessControlsToTheSidesOf": "Nebulosa brings volume and brightness controls to the sides of your screen.",
 			"makeYourselfAtHome": "Make yourself at home.",
 			"aFewSmallChoicesYourWay": "A few small choices, your way.",
 			"alreadyBlooming": "Already in orbit.",
-			"bloomIsAlreadyWorkingGoOnTryItOut": "Nébula is already working. Go on, try it out.",
+			"bloomIsAlreadyWorkingGoOnTryItOut": "Nebulosa is already working. Go on, try it out.",
 			"closeSetup": "Close setup",
 			"dark": "Dark",
 			"light": "Light",
@@ -454,8 +454,8 @@
 			"useYourKeyboardControlsAsUsual": "Use your keyboard controls as usual.",
 			"enableEdgeHoverInSettings": "Enable edge hover in Settings.",
 			"openSettingsFromCommandCenter": "Open Settings from Command Center.",
-			"orRightClickTheDockForBloomOptions": "Or right-click the Dock for Nébula Options.",
-			"quitBloomToRestoreTheWindowsTaskbar": "Quit Nébula to restore the Windows taskbar.",
+			"orRightClickTheDockForBloomOptions": "Or right-click the Dock for Nebulosa Options.",
+			"quitBloomToRestoreTheWindowsTaskbar": "Quit Nebulosa to restore the Windows taskbar.",
 			"couldnTLoadSetupValue1": "Couldn't load setup: {{value1}}",
 			"couldnTFinishSetupPleaseTryAgainValue1": "Couldn't finish setup. Please try again. {{value1}}",
 			"couldnTChangeAppearancePleaseTryAgainValue1": "Couldn't change appearance. Please try again. {{value1}}",
@@ -535,7 +535,7 @@
 			"videos": "Videos"
 		},
 		"aboutTab": {
-			"bloomLogo": "Nébula logo",
+			"bloomLogo": "Nebulosa logo",
 			"exportFailedTryAgain": "Export failed. Try again.",
 			"importFailedCheckTheFileAndTryAgain": "Import failed. Check the file and try again.",
 			"hvalles": "hvalles"
@@ -572,14 +572,14 @@
 			"timeFormatAndUpdateStatusAsTheyAppearInThe": "Time format and update status as they appear in the notch.",
 			"batteryAlert": "Battery alert",
 			"theAlertThresholdControlsWhenTheLowBatteryPulseAppears": "The alert threshold controls when the low-battery pulse appears.",
-			"yourCurrentThemeAppliedToBloomSActualNotchAnd": "Your current theme applied to Nébula's actual notch and dock surfaces.",
+			"yourCurrentThemeAppliedToBloomSActualNotchAnd": "Your current theme applied to Nebulosa's actual notch and dock surfaces.",
 			"resting": "Resting",
 			"theSameCompactNotchShownOnYourDesktop": "The same compact notch shown on your desktop.",
 			"deviceAlert": "Device alert",
-			"bloomSUsbAlertWakesTheNotchEvenWhenIt": "Nébula's USB alert wakes the notch, even when it was hidden.",
+			"bloomSUsbAlertWakesTheNotchEvenWhenIt": "Nebulosa's USB alert wakes the notch, even when it was hidden.",
 			"musicControlsAppearWhenAPlayerIsActive": "Music controls appear when a player is active.",
-			"theBloomDockRisesFromTheBottomEdge": "The Nébula dock rises from the bottom edge.",
-			"bloomSVolumeHudSlidesInFromTheLeftEdge": "Nébula's volume HUD slides in from the left edge.",
+			"theBloomDockRisesFromTheBottomEdge": "The Nebulosa dock rises from the bottom edge.",
+			"bloomSVolumeHudSlidesInFromTheLeftEdge": "Nebulosa's volume HUD slides in from the left edge.",
 			"theBrightnessHudAppearsOnTheRightEdge": "The brightness HUD appears on the right edge.",
 			"1mb": "1MB",
 			"musicModeIsOff": "Music mode is off",
@@ -605,7 +605,7 @@
 			"tabPreviews": "{{tab}} previews"
 		},
 		"generalTab": {
-			"welcomeToBloom": "Welcome to Nébula",
+			"welcomeToBloom": "Welcome to Nebulosa",
 			"replaySetupAndTheQuickGuide": "Replay setup and the quick guide",
 			"openSetup": "Open setup",
 			"saveBeforeSetup": "Save your settings successfully before opening setup."
@@ -628,7 +628,7 @@
 			"layoutAndVisualEffects": "Layout and visual effects",
 			"shelf": "Shelf",
 			"keepItems": "Keep Items",
-			"keepShelfItemsAfterBloomCloses": "Keep shelf items after Nébula closes",
+			"keepShelfItemsAfterBloomCloses": "Keep shelf items after Nebulosa closes",
 			"chooseStatusWidgets": "Choose status widgets ",
 			"arrangeWhatAppearsBesideTheClock": "Arrange what appears beside the clock"
 		},
@@ -640,7 +640,7 @@
 		},
 		"previewMediaPlayer": {
 			"sampleTrack": "Sample track",
-			"bloomPreview": "Nébula preview",
+			"bloomPreview": "Nebulosa preview",
 			"nextTrack": "Next track",
 			"anotherTrack": "Another track",
 			"previousSampleTrack": "Previous sample track",
@@ -663,12 +663,12 @@
 			"addAFolderToTheDock": "Add a folder to the dock"
 		},
 		"settings": {
-			"theEssentialsForHowBloomStartsAndRuns": "The essentials for how Nébula starts and runs.",
+			"theEssentialsForHowBloomStartsAndRuns": "The essentials for how Nebulosa starts and runs.",
 			"makeEverySurfaceFeelAtHomeOnYourDesktop": "Make every surface feel at home on your desktop.",
 			"chooseWhatAppearsAtTheTopOfYourScreen": "Choose what appears at the top of your screen.",
 			"shapeTheTaskbarReplacementAroundYourWorkflow": "Shape the taskbar replacement around your workflow.",
 			"keepQuickControlsVisibleOnlyWhenYouNeedThem": "Keep quick controls visible only when you need them.",
-			"connectYourAppsAndServicesToBloom": "Connect your apps and services to Nébula.",
+			"connectYourAppsAndServicesToBloom": "Connect your apps and services to Nebulosa.",
 			"versionUpdatesAndYourSettingsData": "Version, updates and your settings data.",
 			"makeItYours": "Make it yours",
 			"changesCouldNotBeSavedYourSavedSettingsHaveBeen": "Changes could not be saved. Your saved settings have been restored.",
@@ -745,21 +745,21 @@
 		"setup": "Set up",
 		"connect": "Connect",
 		"loading": "Loading integrations…",
-		"verifyDescription": "Nébula will mark this connection as verified when it receives an event.",
-		"allowHooks": "Allow Nébula’s hooks",
-		"reviewHooks": "Review the Nébula hooks in Codex Settings or use /hooks in the CLI.",
+		"verifyDescription": "Nebulosa will mark this connection as verified when it receives an event.",
+		"allowHooks": "Allow Nebulosa’s hooks",
+		"reviewHooks": "Review the Nebulosa hooks in Codex Settings or use /hooks in the CLI.",
 		"restartOpenCode": "Restart OpenCode. If you use OpenCode 2’s shared service, stop it with opencode service stop, then reopen OpenCode.",
 		"restartDescription": "Restart the agent to load the integration.",
 		"openCodex": "Open Codex settings",
 		"sendPrompt": "Send a new prompt",
-		"watch": "Watch for the activity in Nébula’s notch.",
+		"watch": "Watch for the activity in Nebulosa’s notch.",
 		"close": "Close",
 		"previewSent": "Preview sent to the notch. It waits until the notch is free and Windows allows notifications.",
 		"disconnected": "{{agent}} disconnected. Restart the agent to apply.",
 		"setupLabel": "{{agent}} setup",
 		"verify": "Verify {{agent}}",
 		"restart": "Restart {{agent}}",
-		"configurationNote": "Connecting adds Nébula hooks or a plugin to your agent’s user configuration. Existing hooks are preserved. Restart the agent after connecting or disconnecting; Codex also requires hook review. Start a new prompt after setup. “Test notch” checks Nébula’s display only; “Connected” means Nébula has received an event from the agent. Local Windows sessions only.",
+		"configurationNote": "Connecting adds Nebulosa hooks or a plugin to your agent’s user configuration. Existing hooks are preserved. Restart the agent after connecting or disconnecting; Codex also requires hook review. Start a new prompt after setup. “Test notch” checks Nebulosa’s display only; “Connected” means Nebulosa has received an event from the agent. Local Windows sessions only.",
 		"activityNote": "The activity stays in the notch while your agent works. The logo and status sit on the left, with elapsed time on the right. Click to open your usual notch panel. Completion appears for four seconds. Prompts, responses and tool arguments are never forwarded. Attention alerts leave a badge until dismissed or work resumes."
 	},
 	"agentActivity": {
@@ -781,7 +781,7 @@
 		"agents": "AI agents",
 		"agentsDescription": "Follow your agents’ progress and get notified when they need you.",
 		"calendars": "Calendars",
-		"calendarsDescription": "Bring your schedule into Nébula.",
+		"calendarsDescription": "Bring your schedule into Nebulosa.",
 		"calendarPlanned": "Calendar connections are planned for a future update.",
 		"planned": "Planned"
 	}

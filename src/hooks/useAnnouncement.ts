@@ -47,7 +47,7 @@ function readCached(): Announcement | null {
 function fetchAnnouncement(): Promise<Announcement | null> {
 	if (!inflight) {
 		inflight = (async () => {
-			// Nébula no usa los avisos de la web de Bloom.
+			// Nebulosa no usa los avisos de la web de Bloom.
 			if (!ENDPOINT) return null;
 			const controller = new AbortController();
 			const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);

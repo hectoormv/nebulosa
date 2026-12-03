@@ -137,7 +137,7 @@ function SettingsApp() {
 			<div className="settings-body">
 				<div className="settings-sidebar">
 					<div className="settings-sidebar-intro">
-						<strong>Nébula</strong>
+						<strong>Nebulosa</strong>
 						<span>{t("ui.settings.makeItYours")}</span>
 					</div>
 					{TABS.map(({ id, icon: Icon }) => (

@@ -1,4 +1,4 @@
-name: Compilar y publicar Nébula
+name: Compilar y publicar Nebulosa
 
 # Cada push a main compila una versión nueva (1.0.<número de build>),
 # la firma y la publica en Releases junto con latest.json. La app instalada
@@ -117,6 +117,6 @@ jobs:
         run: |
           gh release create "${{ steps.out.outputs.tag }}" \
             "${{ steps.out.outputs.exe }}" latest.json \
-            --title "Nébula ${{ steps.ver.outputs.version }}" \
+            --title "Nebulosa ${{ steps.ver.outputs.version }}" \
             --notes "$(git log -1 --pretty='%s%n%n%b' | grep -v '^Co-Authored-By\|^Claude-Session')" \
             --latest

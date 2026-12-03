@@ -1,4 +1,4 @@
-> **Nébula** — versión personal de [Bloom](https://github.com/little-systems/bloom) (GPL-3.0) por [Hvalles](https://github.com/hectoormv):
+> **Nebulosa** — versión personal de [Bloom](https://github.com/little-systems/bloom) (GPL-3.0) por [Hvalles](https://github.com/hectoormv):
 > nombre y logo propios, interfaz en español por defecto y batería automática/ocultable en PCs de sobremesa.
 > El instalador se compila solo con GitHub Actions: descárgalo desde **Releases**.
 

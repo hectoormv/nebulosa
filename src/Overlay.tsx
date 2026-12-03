@@ -1077,7 +1077,7 @@ function OverlayApp() {
 						exit={{ opacity: 0 }}
 						transition={{ duration: 0.3 }}
 					>
-						<img src="/bloom.png" className="update-splash-logo" alt="Nébula" />
+						<img src="/bloom.png" className="update-splash-logo" alt="Nebulosa" />
 						<p className="update-splash-text">
 							{updateStatus === "checking" && t("overlay.update.checking")}
 							{updateStatus === "downloading" &&
