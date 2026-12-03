@@ -537,12 +537,9 @@
 		},
 		"aboutTab": {
 			"bloomLogo": "Logo de Nébula",
-			"sehaz": "sehaz",
 			"exportFailedTryAgain": "No se pudo exportar. Inténtalo de nuevo.",
 			"importFailedCheckTheFileAndTryAgain": "No se pudo importar. Revisa el archivo e inténtalo de nuevo.",
-			"hvalles": "hvalles",
-			"basedOn": "Basado en Bloom de",
-			"basedOnTitle": "Proyecto original (GPL-3.0)"
+			"hvalles": "hvalles"
 		},
 		"appearanceTab": {
 			"edgeShine": "Brillo en bordes",

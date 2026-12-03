@@ -652,12 +652,9 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | Reference key | English text |
 | --- | --- |
 | `ui.aboutTab.bloomLogo` | Nébula logo |
-| `ui.aboutTab.sehaz` | sehaz |
 | `ui.aboutTab.exportFailedTryAgain` | Export failed. Try again. |
 | `ui.aboutTab.importFailedCheckTheFileAndTryAgain` | Import failed. Check the file and try again. |
 | `ui.aboutTab.hvalles` | hvalles |
-| `ui.aboutTab.basedOn` | Based on Bloom by |
-| `ui.aboutTab.basedOnTitle` | Original project (GPL-3.0) |
 
 ## Settings: Appearance
 

@@ -93,17 +93,6 @@ export function AboutTab({
 						<span>{t("ui.aboutTab.hvalles")}</span>
 					</button>
 				</p>
-				<p className="about-credit">
-					{t("ui.aboutTab.basedOn")}{" "}
-					<button
-						className="about-author"
-						onClick={() => openUrl("https://github.com/little-systems/bloom")}
-						title={t("ui.aboutTab.basedOnTitle")}
-					>
-						<GithubIcon size={12} />
-						<span>{t("ui.aboutTab.sehaz")}</span>
-					</button>
-				</p>
 			</div>
 
 			<div className="setting-group-label">{t("settings.groups.updates")}</div>
