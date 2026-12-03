@@ -79,15 +79,26 @@ export function AboutTab({
 					alt={t("ui.aboutTab.bloomLogo")}
 					draggable={false}
 				/>
-				<h1 className="about-title">Bloom</h1>
+				<h1 className="about-title">Nébula</h1>
 				<p className="about-version">{t("settings.about.version", { version: appVersion })}</p>
 				<p className="about-credit">
 					{t("settings.about.madeWith")} <span className="about-heart">❤️</span>{" "}
 					{t("settings.about.by")}{" "}
 					<button
 						className="about-author"
-						onClick={() => openUrl("https://github.com/SehajveerSingh2005")}
+						onClick={() => openUrl("https://github.com/hectoormv")}
 						title={t("settings.about.authorTitle")}
+					>
+						<GithubIcon size={12} />
+						<span>{t("ui.aboutTab.hvalles")}</span>
+					</button>
+				</p>
+				<p className="about-credit">
+					{t("ui.aboutTab.basedOn")}{" "}
+					<button
+						className="about-author"
+						onClick={() => openUrl("https://github.com/little-systems/bloom")}
+						title={t("ui.aboutTab.basedOnTitle")}
 					>
 						<GithubIcon size={12} />
 						<span>{t("ui.aboutTab.sehaz")}</span>

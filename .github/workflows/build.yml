@@ -52,7 +52,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: bloom-installer
+          name: nebula-installer
           path: ${{ steps.out.outputs.exe }}
 
       - name: Publish to Releases (latest build)
@@ -63,6 +63,6 @@ jobs:
         run: |
           TAG="build-${GITHUB_RUN_NUMBER}"
           gh release create "$TAG" "${{ steps.out.outputs.exe }}" \
-            --title "Bloom ES (build ${GITHUB_RUN_NUMBER})" \
+            --title "Nébula (build ${GITHUB_RUN_NUMBER})" \
             --notes "Compilación automática de ${GITHUB_SHA::7}. Descarga el -setup.exe de abajo." \
             --latest

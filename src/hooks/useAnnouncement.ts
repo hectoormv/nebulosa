@@ -10,7 +10,7 @@ export interface Announcement {
 	url?: string;
 }
 
-const ENDPOINT = "https://bloom.sehaz.space/announcements.json";
+const ENDPOINT: string = "";
 const CACHE_KEY = "bloom-announcement-cache";
 const CACHE_AT_KEY = "bloom-announcement-cache-at";
 const DISMISSED_KEY = "bloom-announcement-dismissed";
@@ -47,6 +47,8 @@ function readCached(): Announcement | null {
 function fetchAnnouncement(): Promise<Announcement | null> {
 	if (!inflight) {
 		inflight = (async () => {
+			// Nébula no usa los avisos de la web de Bloom.
+			if (!ENDPOINT) return null;
 			const controller = new AbortController();
 			const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
 			try {

@@ -77,10 +77,10 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | Reference key | English text |
 | --- | --- |
 | `settings.general.language` | Language |
-| `settings.general.languageDesc` | Bloom's display language |
+| `settings.general.languageDesc` | Nébula's display language |
 | `settings.general.languageSystem` | System default |
 | `settings.general.launchAtLogin` | Launch at Login |
-| `settings.general.launchAtLoginDesc` | Open Bloom automatically |
+| `settings.general.launchAtLoginDesc` | Open Nébula automatically |
 | `settings.general.updateIndicator` | Update Indicator |
 | `settings.general.updateIndicatorDesc` | Show green dot when update available |
 | `settings.general.time24h` | 24-Hour Time |
@@ -93,10 +93,10 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `settings.general.lowBattery` | Low Battery Alert |
 | `settings.general.lowBatteryDesc` | Trigger at {{percent}}% |
 | `settings.general.reset` | Reset to Defaults |
-| `settings.general.resetDesc` | Restore all settings and restart Bloom |
-| `settings.general.restart` | Restart Bloom |
+| `settings.general.resetDesc` | Restore all settings and restart Nébula |
+| `settings.general.restart` | Restart Nébula |
 | `settings.general.restartDesc` | Reinitialize all components |
-| `settings.general.quit` | Quit Bloom |
+| `settings.general.quit` | Quit Nébula |
 | `settings.general.quitDesc` | Exit application completely |
 | `settings.general.languageFallbackDesc` | Untranslated text uses English. Community translations may be incomplete. |
 
@@ -129,7 +129,7 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 
 | Reference key | English text |
 | --- | --- |
-| `settings.dock.enabled` | Bloom Dock |
+| `settings.dock.enabled` | Nébula Dock |
 | `settings.dock.enabledDesc` | Replace Windows taskbar |
 | `settings.dock.behavior` | Behavior |
 | `settings.dock.behaviorDesc` | Choose how the dock appears |
@@ -145,10 +145,10 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `settings.dock.startIconDesc` | Choose the dock start button icon |
 | `settings.dock.startIconCustom` | Custom icon |
 | `settings.dock.startIconReset` | Reset to default |
-| `settings.dock.iconBloom` | Bloom |
-| `settings.dock.iconColorful` | Colorful |
+| `settings.dock.iconBloom` | Nébula |
+| `settings.dock.iconColorful` | Fire |
 | `settings.dock.iconGolden` | Golden |
-| `settings.dock.iconOrange` | Orange |
+| `settings.dock.iconOrange` | Red |
 | `settings.dock.iconWindows` | Windows |
 
 ## Settings → Notch
@@ -195,11 +195,11 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | Reference key | English text |
 | --- | --- |
 | `settings.overlays.volume` | Volume HUD |
-| `settings.overlays.volumeDesc` | Bloom volume overlay |
+| `settings.overlays.volumeDesc` | Nébula volume overlay |
 | `settings.overlays.volumeEdge` | Show on Edge Hover |
 | `settings.overlays.volumeEdgeDesc` | Slide in from left edge |
 | `settings.overlays.brightness` | Brightness HUD |
-| `settings.overlays.brightnessDesc` | Bloom brightness overlay |
+| `settings.overlays.brightnessDesc` | Nébula brightness overlay |
 | `settings.overlays.brightnessEdge` | Show on Edge Hover |
 | `settings.overlays.brightnessEdgeDesc` | Slide in from right edge |
 
@@ -213,7 +213,7 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `settings.about.authorTitle` | sehaz on GitHub |
 | `settings.about.checking` | Checking... |
 | `settings.about.available` | Update Available (v{{version}}) |
-| `settings.about.upToDate` | Bloom is up to date |
+| `settings.about.upToDate` | Nébula is up to date |
 | `settings.about.downloading` | Downloading Update... |
 | `settings.about.installing` | Installing... |
 | `settings.about.noUpdates` | No updates found |
@@ -235,11 +235,11 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 
 | Reference key | English text |
 | --- | --- |
-| `settings.dialogs.resetTitle` | Reset Bloom to Defaults |
-| `settings.dialogs.resetBody` | All settings return to their defaults and Bloom restarts. Pinned apps and custom icons are kept. |
+| `settings.dialogs.resetTitle` | Reset Nébula to Defaults |
+| `settings.dialogs.resetBody` | All settings return to their defaults and Nébula restarts. Pinned apps and custom icons are kept. |
 | `settings.dialogs.resetConfirm` | Reset and Restart |
-| `settings.dialogs.exportTitle` | Export Bloom Settings |
-| `settings.dialogs.importTitle` | Import Bloom Settings |
+| `settings.dialogs.exportTitle` | Export Nébula Settings |
+| `settings.dialogs.importTitle` | Import Nébula Settings |
 
 ## Dock → Menu
 
@@ -251,7 +251,7 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `dock.menu.changeIcon` | Change Icon... |
 | `dock.menu.resetIcon` | Reset Icon |
 | `dock.menu.addApp` | Add App to Dock... |
-| `dock.menu.bloomOptions` | Bloom Options |
+| `dock.menu.bloomOptions` | Nébula Options |
 | `dock.menu.quitApp` | Quit {{name}} |
 
 ## Dock → Options
@@ -259,9 +259,9 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | Reference key | English text |
 | --- | --- |
 | `dock.options.openSettings` | Open Settings |
-| `dock.options.restart` | Restart Bloom |
+| `dock.options.restart` | Restart Nébula |
 | `dock.options.clearIconCache` | Clear Icon Cache |
-| `dock.options.quit` | Quit Bloom |
+| `dock.options.quit` | Quit Nébula |
 
 ## Dock → Add App
 
@@ -352,8 +352,8 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `notch.commandCenter.energySaver` | Energy Saver: {{state}} — Click to open Settings |
 | `notch.commandCenter.systemTray` | System Tray |
 | `notch.commandCenter.notificationCenter` | Notification Center |
-| `notch.commandCenter.bloomSettings` | Bloom Settings |
-| `notch.commandCenter.restartBloom` | Restart Bloom |
+| `notch.commandCenter.bloomSettings` | Nébula Settings |
+| `notch.commandCenter.restartBloom` | Restart Nébula |
 | `notch.commandCenter.volume` | Volume |
 | `notch.commandCenter.brightness` | Brightness |
 
@@ -460,7 +460,7 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `ui.bluetoothPanel.bluetoothIsOff` | Bluetooth is off |
 | `ui.bluetoothPanel.moreBluetoothSettings` | More Bluetooth settings |
 | `ui.bluetoothPanel.refreshAndTryAgain` | Refresh and try again |
-| `ui.bluetoothPanel.bloomCanConnectHeadphonesAndSpeakersOnly` | Bloom can connect headphones and speakers only |
+| `ui.bluetoothPanel.bloomCanConnectHeadphonesAndSpeakersOnly` | Nébula can connect headphones and speakers only |
 | `ui.bluetoothPanel.theDeviceDidnTAnswerInTime` | The device didn't answer in time |
 | `ui.bluetoothPanel.pairingWasCancelled` | Pairing was cancelled |
 | `ui.bluetoothPanel.couldnTPairWithThisDevice` | Couldn't pair with this device |
@@ -513,8 +513,8 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `ui.onboarding.theIsland` | The Island |
 | `ui.onboarding.theDock` | The Dock |
 | `ui.onboarding.default` | Default:  |
-| `ui.onboarding.welcomeToBloom` | Welcome to Bloom. |
-| `ui.onboarding.bloomMakesYourWindowsDesktopFeelAlive` | Bloom makes your Windows desktop feel alive. |
+| `ui.onboarding.welcomeToBloom` | Welcome to Nébula. |
+| `ui.onboarding.bloomMakesYourWindowsDesktopFeelAlive` | Nébula makes your Windows desktop feel alive. |
 | `ui.onboarding.meetTheIsland` | Meet the Island. |
 | `ui.onboarding.musicWidgetsAndQuickControlsTogetherAtTheTopOf` | Music, widgets and quick controls, together at the top of your screen. |
 | `ui.onboarding.keepItInReach` | Keep it in reach. |
@@ -524,11 +524,11 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `ui.onboarding.giveYourAppsSomeSpace` | Give your apps some space. |
 | `ui.onboarding.chooseWhenYourDockStaysOnScreen` | Choose when your Dock stays on screen. |
 | `ui.onboarding.aLittleLessInterruption` | A little less interruption. |
-| `ui.onboarding.bloomBringsVolumeAndBrightnessControlsToTheSidesOf` | Bloom brings volume and brightness controls to the sides of your screen. |
+| `ui.onboarding.bloomBringsVolumeAndBrightnessControlsToTheSidesOf` | Nébula brings volume and brightness controls to the sides of your screen. |
 | `ui.onboarding.makeYourselfAtHome` | Make yourself at home. |
 | `ui.onboarding.aFewSmallChoicesYourWay` | A few small choices, your way. |
-| `ui.onboarding.alreadyBlooming` | Already blooming. |
-| `ui.onboarding.bloomIsAlreadyWorkingGoOnTryItOut` | Bloom is already working. Go on, try it out. |
+| `ui.onboarding.alreadyBlooming` | Already in orbit. |
+| `ui.onboarding.bloomIsAlreadyWorkingGoOnTryItOut` | Nébula is already working. Go on, try it out. |
 | `ui.onboarding.closeSetup` | Close setup |
 | `ui.onboarding.dark` | Dark |
 | `ui.onboarding.light` | Light |
@@ -542,7 +542,7 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `ui.onboarding.skip` | Skip |
 | `ui.onboarding.saving` | Saving… |
 | `ui.onboarding.showMeAround` | Show me around |
-| `ui.onboarding.letSBloom` | Let's bloom |
+| `ui.onboarding.letSBloom` | Lift off |
 | `ui.onboarding.continue` | Continue |
 | `ui.onboarding.hoverToRevealWidgets` | Hover to reveal widgets. |
 | `ui.onboarding.whileHoveringClickSwipeOrScrollToOpenAndSwitch` | While hovering, click, swipe or scroll to open and switch modes. |
@@ -552,8 +552,8 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `ui.onboarding.useYourKeyboardControlsAsUsual` | Use your keyboard controls as usual. |
 | `ui.onboarding.enableEdgeHoverInSettings` | Enable edge hover in Settings. |
 | `ui.onboarding.openSettingsFromCommandCenter` | Open Settings from Command Center. |
-| `ui.onboarding.orRightClickTheDockForBloomOptions` | Or right-click the Dock for Bloom Options. |
-| `ui.onboarding.quitBloomToRestoreTheWindowsTaskbar` | Quit Bloom to restore the Windows taskbar. |
+| `ui.onboarding.orRightClickTheDockForBloomOptions` | Or right-click the Dock for Nébula Options. |
+| `ui.onboarding.quitBloomToRestoreTheWindowsTaskbar` | Quit Nébula to restore the Windows taskbar. |
 | `ui.onboarding.couldnTLoadSetupValue1` | Couldn't load setup: {{value1}} |
 | `ui.onboarding.couldnTFinishSetupPleaseTryAgainValue1` | Couldn't finish setup. Please try again. {{value1}} |
 | `ui.onboarding.couldnTChangeAppearancePleaseTryAgainValue1` | Couldn't change appearance. Please try again. {{value1}} |
@@ -651,10 +651,13 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 
 | Reference key | English text |
 | --- | --- |
-| `ui.aboutTab.bloomLogo` | Bloom Logo |
+| `ui.aboutTab.bloomLogo` | Nébula logo |
 | `ui.aboutTab.sehaz` | sehaz |
 | `ui.aboutTab.exportFailedTryAgain` | Export failed. Try again. |
 | `ui.aboutTab.importFailedCheckTheFileAndTryAgain` | Import failed. Check the file and try again. |
+| `ui.aboutTab.hvalles` | hvalles |
+| `ui.aboutTab.basedOn` | Based on Bloom by |
+| `ui.aboutTab.basedOnTitle` | Original project (GPL-3.0) |
 
 ## Settings: Appearance
 
@@ -697,14 +700,14 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `ui.featurePreview.timeFormatAndUpdateStatusAsTheyAppearInThe` | Time format and update status as they appear in the notch. |
 | `ui.featurePreview.batteryAlert` | Battery alert |
 | `ui.featurePreview.theAlertThresholdControlsWhenTheLowBatteryPulseAppears` | The alert threshold controls when the low-battery pulse appears. |
-| `ui.featurePreview.yourCurrentThemeAppliedToBloomSActualNotchAnd` | Your current theme applied to Bloom's actual notch and dock surfaces. |
+| `ui.featurePreview.yourCurrentThemeAppliedToBloomSActualNotchAnd` | Your current theme applied to Nébula's actual notch and dock surfaces. |
 | `ui.featurePreview.resting` | Resting |
 | `ui.featurePreview.theSameCompactNotchShownOnYourDesktop` | The same compact notch shown on your desktop. |
 | `ui.featurePreview.deviceAlert` | Device alert |
-| `ui.featurePreview.bloomSUsbAlertWakesTheNotchEvenWhenIt` | Bloom's USB alert wakes the notch, even when it was hidden. |
+| `ui.featurePreview.bloomSUsbAlertWakesTheNotchEvenWhenIt` | Nébula's USB alert wakes the notch, even when it was hidden. |
 | `ui.featurePreview.musicControlsAppearWhenAPlayerIsActive` | Music controls appear when a player is active. |
-| `ui.featurePreview.theBloomDockRisesFromTheBottomEdge` | The Bloom dock rises from the bottom edge. |
-| `ui.featurePreview.bloomSVolumeHudSlidesInFromTheLeftEdge` | Bloom's volume HUD slides in from the left edge. |
+| `ui.featurePreview.theBloomDockRisesFromTheBottomEdge` | The Nébula dock rises from the bottom edge. |
+| `ui.featurePreview.bloomSVolumeHudSlidesInFromTheLeftEdge` | Nébula's volume HUD slides in from the left edge. |
 | `ui.featurePreview.theBrightnessHudAppearsOnTheRightEdge` | The brightness HUD appears on the right edge. |
 | `ui.featurePreview.1mb` | 1MB |
 | `ui.featurePreview.musicModeIsOff` | Music mode is off |
@@ -733,7 +736,7 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 
 | Reference key | English text |
 | --- | --- |
-| `ui.generalTab.welcomeToBloom` | Welcome to Bloom |
+| `ui.generalTab.welcomeToBloom` | Welcome to Nébula |
 | `ui.generalTab.replaySetupAndTheQuickGuide` | Replay setup and the quick guide |
 | `ui.generalTab.openSetup` | Open setup |
 | `ui.generalTab.saveBeforeSetup` | Save your settings successfully before opening setup. |
@@ -759,7 +762,7 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `ui.notchTab.layoutAndVisualEffects` | Layout and visual effects |
 | `ui.notchTab.shelf` | Shelf |
 | `ui.notchTab.keepItems` | Keep Items |
-| `ui.notchTab.keepShelfItemsAfterBloomCloses` | Keep shelf items after Bloom closes |
+| `ui.notchTab.keepShelfItemsAfterBloomCloses` | Keep shelf items after Nébula closes |
 | `ui.notchTab.chooseStatusWidgets` | Choose status widgets  |
 | `ui.notchTab.arrangeWhatAppearsBesideTheClock` | Arrange what appears beside the clock |
 
@@ -777,7 +780,7 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | Reference key | English text |
 | --- | --- |
 | `ui.previewMediaPlayer.sampleTrack` | Sample track |
-| `ui.previewMediaPlayer.bloomPreview` | Bloom preview |
+| `ui.previewMediaPlayer.bloomPreview` | Nébula preview |
 | `ui.previewMediaPlayer.nextTrack` | Next track |
 | `ui.previewMediaPlayer.anotherTrack` | Another track |
 | `ui.previewMediaPlayer.previousSampleTrack` | Previous sample track |
@@ -806,12 +809,12 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 
 | Reference key | English text |
 | --- | --- |
-| `ui.settings.theEssentialsForHowBloomStartsAndRuns` | The essentials for how Bloom starts and runs. |
+| `ui.settings.theEssentialsForHowBloomStartsAndRuns` | The essentials for how Nébula starts and runs. |
 | `ui.settings.makeEverySurfaceFeelAtHomeOnYourDesktop` | Make every surface feel at home on your desktop. |
 | `ui.settings.chooseWhatAppearsAtTheTopOfYourScreen` | Choose what appears at the top of your screen. |
 | `ui.settings.shapeTheTaskbarReplacementAroundYourWorkflow` | Shape the taskbar replacement around your workflow. |
 | `ui.settings.keepQuickControlsVisibleOnlyWhenYouNeedThem` | Keep quick controls visible only when you need them. |
-| `ui.settings.connectYourAppsAndServicesToBloom` | Connect your apps and services to Bloom. |
+| `ui.settings.connectYourAppsAndServicesToBloom` | Connect your apps and services to Nébula. |
 | `ui.settings.versionUpdatesAndYourSettingsData` | Version, updates and your settings data. |
 | `ui.settings.makeItYours` | Make it yours |
 | `ui.settings.changesCouldNotBeSavedYourSavedSettingsHaveBeen` | Changes could not be saved. Your saved settings have been restored. |
@@ -905,21 +908,21 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `agentIntegrations.setup` | Set up |
 | `agentIntegrations.connect` | Connect |
 | `agentIntegrations.loading` | Loading integrations… |
-| `agentIntegrations.verifyDescription` | Bloom will mark this connection as verified when it receives an event. |
-| `agentIntegrations.allowHooks` | Allow Bloom’s hooks |
-| `agentIntegrations.reviewHooks` | Review the Bloom hooks in Codex Settings or use /hooks in the CLI. |
+| `agentIntegrations.verifyDescription` | Nébula will mark this connection as verified when it receives an event. |
+| `agentIntegrations.allowHooks` | Allow Nébula’s hooks |
+| `agentIntegrations.reviewHooks` | Review the Nébula hooks in Codex Settings or use /hooks in the CLI. |
 | `agentIntegrations.restartOpenCode` | Restart OpenCode. If you use OpenCode 2’s shared service, stop it with opencode service stop, then reopen OpenCode. |
 | `agentIntegrations.restartDescription` | Restart the agent to load the integration. |
 | `agentIntegrations.openCodex` | Open Codex settings |
 | `agentIntegrations.sendPrompt` | Send a new prompt |
-| `agentIntegrations.watch` | Watch for the activity in Bloom’s notch. |
+| `agentIntegrations.watch` | Watch for the activity in Nébula’s notch. |
 | `agentIntegrations.close` | Close |
 | `agentIntegrations.previewSent` | Preview sent to the notch. It waits until the notch is free and Windows allows notifications. |
 | `agentIntegrations.disconnected` | {{agent}} disconnected. Restart the agent to apply. |
 | `agentIntegrations.setupLabel` | {{agent}} setup |
 | `agentIntegrations.verify` | Verify {{agent}} |
 | `agentIntegrations.restart` | Restart {{agent}} |
-| `agentIntegrations.configurationNote` | Connecting adds Bloom hooks or a plugin to your agent’s user configuration. Existing hooks are preserved. Restart the agent after connecting or disconnecting; Codex also requires hook review. Start a new prompt after setup. “Test notch” checks Bloom’s display only; “Connected” means Bloom has received an event from the agent. Local Windows sessions only. |
+| `agentIntegrations.configurationNote` | Connecting adds Nébula hooks or a plugin to your agent’s user configuration. Existing hooks are preserved. Restart the agent after connecting or disconnecting; Codex also requires hook review. Start a new prompt after setup. “Test notch” checks Nébula’s display only; “Connected” means Nébula has received an event from the agent. Local Windows sessions only. |
 | `agentIntegrations.activityNote` | The activity stays in the notch while your agent works. The logo and status sit on the left, with elapsed time on the right. Click to open your usual notch panel. Completion appears for four seconds. Prompts, responses and tool arguments are never forwarded. Attention alerts leave a badge until dismissed or work resumes. |
 
 ## Agent Activity
@@ -947,6 +950,6 @@ This page is generated from the [current English catalog](../src/i18n/locales/en
 | `integrations.agents` | AI agents |
 | `integrations.agentsDescription` | Follow your agents’ progress and get notified when they need you. |
 | `integrations.calendars` | Calendars |
-| `integrations.calendarsDescription` | Bring your schedule into Bloom. |
+| `integrations.calendarsDescription` | Bring your schedule into Nébula. |
 | `integrations.calendarPlanned` | Calendar connections are planned for a future update. |
 | `integrations.planned` | Planned |
