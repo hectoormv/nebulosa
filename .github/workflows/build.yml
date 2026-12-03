@@ -1,13 +1,19 @@
-name: Build Windows installer
+name: Compilar y publicar Nébula
+
+# Cada push a main compila una versión nueva (1.0.<número de build>),
+# la firma y la publica en Releases junto con latest.json. La app instalada
+# lo consulta para actualizarse sola.
 
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - "**.md"
   workflow_dispatch:
 
 concurrency:
-  group: build-${{ github.ref }}
-  cancel-in-progress: true
+  group: release
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -16,6 +22,8 @@ jobs:
   build:
     runs-on: windows-latest
     timeout-minutes: 60
+    env:
+      REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v4
 
@@ -31,38 +39,84 @@ jobs:
         with:
           workspaces: src-tauri
 
-      - name: Install dependencies
+      - name: Comprobar clave de firma
+        shell: bash
+        env:
+          KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then
+            echo "::error::Falta el secreto TAURI_SIGNING_PRIVATE_KEY (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+
+      - name: Poner número de versión
+        id: ver
+        shell: bash
+        run: |
+          VERSION="1.0.${GITHUB_RUN_NUMBER}"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          bun -e "
+            const fs = require('fs');
+            for (const f of ['src-tauri/tauri.conf.json', 'package.json']) {
+              const j = JSON.parse(fs.readFileSync(f, 'utf8'));
+              j.version = '$VERSION';
+              fs.writeFileSync(f, JSON.stringify(j, null, 2) + '\n');
+            }"
+          echo "Versión: $VERSION"
+
+      - name: Instalar dependencias
         run: bun install --frozen-lockfile
 
-      - name: Check translations
+      - name: Comprobar traducciones
         run: |
           bun run i18n:check
           bun run i18n:test
 
-      - name: Build installer
+      - name: Compilar instalador firmado
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         run: bun run tauri build --bundles nsis
 
-      - name: Collect installer
+      - name: Preparar latest.json
         id: out
         shell: bash
         run: |
-          EXE=$(ls src-tauri/target/release/bundle/nsis/*-setup.exe | head -n 1)
-          echo "exe=$EXE" >> "$GITHUB_OUTPUT"
+          VERSION="${{ steps.ver.outputs.version }}"
+          TAG="v$VERSION"
+          DIR=src-tauri/target/release/bundle/nsis
+          EXE=$(ls "$DIR"/*-setup.exe | head -n 1)
+          NAME=$(basename "$EXE")
+          # GitHub cambia los espacios del nombre por puntos al subirlo.
+          URL_NAME="${NAME// /.}"
+          export SIG=$(cat "$EXE.sig")
+          export NOTES=$(git log -1 --pretty=%s)
+          DATE=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          bun -e "
+            const fs = require('fs');
+            fs.writeFileSync('latest.json', JSON.stringify({
+              version: '$VERSION',
+              notes: process.env.NOTES,
+              pub_date: '$DATE',
+              platforms: {
+                'windows-x86_64': {
+                  signature: process.env.SIG,
+                  url: 'https://github.com/$REPO/releases/download/$TAG/$URL_NAME'
+                }
+              }
+            }, null, 2));"
+          cat latest.json
           sha256sum "$EXE"
+          echo "exe=$EXE" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: nebula-installer
-          path: ${{ steps.out.outputs.exe }}
-
-      - name: Publish to Releases (latest build)
-        if: github.ref == 'refs/heads/main'
+      - name: Publicar en Releases
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          TAG="build-${GITHUB_RUN_NUMBER}"
-          gh release create "$TAG" "${{ steps.out.outputs.exe }}" \
-            --title "Nébula (build ${GITHUB_RUN_NUMBER})" \
-            --notes "Compilación automática de ${GITHUB_SHA::7}. Descarga el -setup.exe de abajo." \
+          gh release create "${{ steps.out.outputs.tag }}" \
+            "${{ steps.out.outputs.exe }}" latest.json \
+            --title "Nébula ${{ steps.ver.outputs.version }}" \
+            --notes "$(git log -1 --pretty='%s%n%n%b' | grep -v '^Co-Authored-By\|^Claude-Session')" \
             --latest

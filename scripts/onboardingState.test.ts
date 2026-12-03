@@ -1,12 +1,12 @@
 import { expect, test } from "bun:test";
 import { onboardingChoices, saveOnboardingChoice } from "../src/onboardingState";
 
-test("new installs select Fixed Island and Smart Dock without opting into updates or startup", () => {
+test("new installs select Fixed Island and Smart Dock with updates on and startup off", () => {
 	expect(onboardingChoices({}, false)).toEqual({
 		island: "fixed",
 		dock: "smart",
 		autostart: false,
-		autoUpdate: false
+		autoUpdate: true
 	});
 });
 

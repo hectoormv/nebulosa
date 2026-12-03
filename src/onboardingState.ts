@@ -20,7 +20,7 @@ export function onboardingChoices(
 		island: mode(settings["bloom-notch-mode"], "fixed"),
 		dock: mode(settings["bloom-dock-mode"], "smart"),
 		autostart,
-		autoUpdate: settings["bloom-auto-update"] === "true"
+		autoUpdate: settings["bloom-auto-update"] !== "false"
 	};
 }
 

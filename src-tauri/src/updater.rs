@@ -8,15 +8,18 @@ use tauri::{AppHandle, Emitter, Manager};
 use tauri_plugin_updater::UpdaterExt;
 
 /// Minimum time between background update checks. Manual checks bypass this.
-const CHECK_INTERVAL_SECS: i64 = 24 * 60 * 60;
+/// Nébula: hourly, so a new build pushed to GitHub shows up the same day.
+const CHECK_INTERVAL_SECS: i64 = 60 * 60;
+/// How often a running app re-checks GitHub for a new build.
+const PERIODIC_CHECK_SECS: u64 = 60 * 60;
 /// Network timeout for a single manifest request. Generous on purpose: a
 /// stalled TCP connect to github.com can burn ~21s in SYN retries before
 /// succeeding, and the previous 10s cap made every check time out on such
 /// routes (no update found / no badge).
 const CHECK_TIMEOUT_SECS: u64 = 60;
-/// A release must be at least this old before auto-update installs it, so a
-/// broken release cannot reach everyone within minutes of being published.
-const MIN_AUTO_INSTALL_AGE_SECS: i64 = 24 * 60 * 60;
+/// A release must be at least this old before auto-update installs it.
+/// Nébula is a personal build, so new releases install right away.
+const MIN_AUTO_INSTALL_AGE_SECS: i64 = 0;
 /// Minimum time before an auto-install retries a version whose installer was
 /// already launched. Without it, a failed install would re-download and exit
 /// on every startup, because the process exits from inside the install path.
@@ -119,7 +122,8 @@ fn cached_result(app: &AppHandle) -> Option<UpdateCheckResult> {
 
 pub fn release_is_old_enough(result: &UpdateCheckResult) -> bool {
     match result.date.as_deref().and_then(parse_rfc3339_utc) {
-        Some(published) => now_secs() - published >= MIN_AUTO_INSTALL_AGE_SECS,
+        // Small tolerance so a slightly fast GitHub clock never blocks it.
+        Some(published) => now_secs() - published >= MIN_AUTO_INSTALL_AGE_SECS - 10 * 60,
         None => false,
     }
 }
@@ -296,8 +300,9 @@ async fn install_inner(app: &AppHandle) -> Result<(), String> {
 /// Startup entry point: always checks so the UI can show an update badge, and
 /// auto-installs only when the user enabled it and the release has aged.
 pub async fn run_startup_check(app: AppHandle) {
+    // Nébula: auto-update is on unless the user turned it off.
     let auto_update =
-        crate::utils::get_setting_str(&app, "bloom-auto-update").as_deref() == Some("true");
+        crate::utils::get_setting_str(&app, "bloom-auto-update").as_deref() != Some("false");
 
     if auto_update {
         let _ = app.emit(
@@ -353,6 +358,16 @@ pub async fn run_startup_check(app: AppHandle) {
             "auto-update-status",
             serde_json::json!({ "status": "done" }),
         );
+    }
+}
+
+/// While the app runs, re-check GitHub every hour so a new build shows the
+/// update badge without a restart. Installing is left to the next startup
+/// (or the "Update" button) so it never interrupts a game or a stream.
+pub async fn run_periodic_checks(app: AppHandle) {
+    loop {
+        tokio::time::sleep(Duration::from_secs(PERIODIC_CHECK_SECS)).await;
+        let _ = check(&app, false).await;
     }
 }
 

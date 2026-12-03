@@ -2,7 +2,7 @@
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Nebula",
   "mainBinaryName": "bloom",
-  "version": "3.10.2",
+  "version": "1.0.0",
   "identifier": "com.hvalles.nebula",
   "build": {
     "beforeDevCommand": "bun run dev",
@@ -103,7 +103,7 @@
   },
   "bundle": {
     "active": true,
-    "createUpdaterArtifacts": false,
+    "createUpdaterArtifacts": true,
     "targets": ["nsis"],
     "publisher": "Hvalles",
     "copyright": "Copyright © 2026 Hvalles. Basado en Bloom © Sehajveer Singh (GPL-3.0)",
@@ -129,7 +129,7 @@
       "endpoints": [
         "https://github.com/hectoormv/nebula/releases/latest/download/latest.json"
       ],
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQzQTAzNTlBRUFFODRFMDUKUldRRlR1anFtaldnUThWRExWQ2ZDVmxhNGlFREFPYWZoV1BWbGdQNUxxdHpnbzZPbGh4SWxVMk0K"
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEFCNUFDNzM4RjgyMzI5N0UKUldSK0tTUDRPTWRhcXpkazM4SWRLeEhjWFJja3FPWjQ2Z2wrR3JnTUttak1rcVd0WmxrL3ZBQmwK"
     }
   }
 }
