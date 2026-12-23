@@ -3,6 +3,7 @@ name: Compilar y publicar Nebulosa
 # Cada push a main compila una versión nueva (1.0.<número de build>),
 # la firma y la publica en Releases junto con latest.json. La app instalada
 # lo consulta para actualizarse sola.
+# Para recompilar sin cambios: Actions > "Compilar y publicar Nebulosa" > Run workflow.
 
 on:
   push:
