@@ -1,190 +1,79 @@
-> **Nebulosa** — versión personal de [Bloom](https://github.com/little-systems/bloom) (GPL-3.0) por [Hvalles](https://github.com/hectoormv):
-> nombre y logo propios, interfaz en español por defecto y batería automática/ocultable en PCs de sobremesa.
-> El instalador se compila solo con GitHub Actions: descárgalo desde **Releases**.
-
 <div align="center">
 
-<img 
-  src="https://github.com/user-attachments/assets/962887ec-636b-4e0f-90eb-0862c0feefca" 
-  width="72"
-/>
+<img src="docs/img/logo.png" width="96" alt="Logo de Nebulosa" />
 
-# Bloom
+# Nebulosa
+
+**Isla dinámica y dock para Windows, en español.**
+
+[![Descargar](https://img.shields.io/github/v/release/hectoormv/nebulosa?label=Descargar&color=ff3b30)](https://github.com/hectoormv/nebulosa/releases/latest)
 
 <br/>
 
-<!-- HERO SHOWCASE — full-width cinematic shot or video -->
-<!-- ![Hero](your-hero-url) -->
-<img width="1920" height="1080" alt="Bloom Hero" src="https://github.com/user-attachments/assets/22041f25-a69e-457d-80d9-7dfbfbed2d29" />
-
-<video width="1920" height="1080" src="https://github.com/user-attachments/assets/fa7f949b-d9c3-4a92-b00d-e1132c0f3ff1">
+<img src="docs/img/escritorio.png" width="900" alt="Nebulosa en el escritorio: isla arriba, ajustes y dock abajo" />
 
 </div>
 
 ---
 
-Bloom makes your Windows desktop feel alive.
+## Qué es
 
-Every transition is a physics simulation.
-Every element responds to touch.
-Every pixel is in motion.
+Nebulosa sustituye la barra de tareas de Windows por un **dock** y añade una **isla** en la parte de arriba de la pantalla, al estilo de la isla dinámica del iPhone. Todo con animaciones suaves y consumiendo muy poco.
 
-Your desktop has been asleep for years.
-This wakes it up.
-
----
-
-## The Island
-
-<!-- SHOWCASE: GIF or short clip — Island expanding, cycling through modes (3-5s) -->
-<!-- ![Island Demo](your-island-gif-url) -->
+## La isla
 
 <p align="center">
-  <img width="430" height="70" alt="Bloom Island" src="https://github.com/user-attachments/assets/0d723558-9df4-4214-b20e-4a1f97eb1f22" />
+  <img src="docs/img/isla.png" width="560" alt="Estados de la isla: cerrada, música, centro de control y calendario" />
 </p>
 
-A notch at the top of your screen that adapts to what you're doing.
+- **Cerrada**: la hora y, si suena música, la portada y un visualizador que se mueve con el audio.
+- **Música**: portada, canción, artista, controles y volumen.
+- **Centro de control**: Wi-Fi, Bluetooth, no molestar, volumen y brillo.
+- **Calendario**: vista del mes y temporizador Pomodoro.
 
-Scroll or swipe to switch modes.
-Watch it transform.
+Pasa de un panel a otro con las flechas que hay junto a la hora.
 
-**Music** — album art, track info, playback controls. A visualizer that reacts to five frequency bands with spring physics. It moves when the music plays.
+## El dock
 
-<!-- SHOWCASE: GIF — music mode reacting to a song -->
-<!-- ![Music Visualizer](your-music-gif-url) -->
+- Sustituye a la barra de tareas de Windows.
+- Arrastra los iconos para reordenarlos.
+- Pasa el ratón por encima para ver la ventana de cada app.
+- Clic derecho para el menú de cada app.
 
-**Command Center** — WiFi, Bluetooth, Do Not Disturb, volume, brightness. Everything you usually dig through settings for.
+## Pensado para mí
 
-<!-- SHOWCASE: GIF — command center toggling controls -->
-<!-- ![Command Center](your-command-center-gif-url) -->
+- **En español** desde el primer momento.
+- **Batería automática**: en un PC de sobremesa no aparece; en un portátil, sí. También se puede forzar desde *Ajustes → General → Batería del PC*.
+- **Se actualiza sola**: cada versión nueva que publico aquí llega a la app. Si prefieres quedarte en una versión, desactiva *Actualización automática* en *Ajustes → Acerca de*.
 
-**Status** — Battery, weather. Your desktop, summarized.
+## Instalar
 
-**Calendar** — A month view with a Pomodoro timer. Focus without switching apps.
+1. Si tienes **Bloom** instalado, desinstálalo primero (las dos apps sustituyen la barra de tareas).
+2. Descarga `Nebulosa_x.x.x_x64-setup.exe` desde [Releases](https://github.com/hectoormv/nebulosa/releases/latest).
+3. Ejecútalo. Si Windows SmartScreen avisa, pulsa **Más información → Ejecutar de todas formas** (la app no tiene un certificado de pago).
 
-Each transition is spring-loaded.
-Width, height, border-radius, position — all animate independently.
-It feels mechanical. In a good way.
+Requiere Windows de 64 bits.
 
----
+## Compilar desde el código
 
-## The Dock
-
-<!-- SHOWCASE: GIF — dock appearing on hover, drag-reorder, window previews -->
-<!-- ![Dock Demo](your-dock-gif-url) -->
-
-<p align="center">
-  <img width="576" height="102" alt="Bloom Dock" src="https://github.com/user-attachments/assets/96229f0e-1246-4baf-b8ad-3e8f77142a12" />
-</p>
-
-A taskbar that actually moves.
-
-Bloom replaces your native Windows taskbar.
-It sits at the bottom of your screen, always there when you need it.
-
-Drag to reorder.
-Hover for window previews.
-Right-click for context menus.
-
-It's not an overlay.
-It _is_ your taskbar.
-
-<!-- SHOWCASE: GIF — dock hover previews in action -->
-<!-- ![Window Previews](your-preview-gif-url) -->
-
----
-
-## Under the Hood
-
-<!-- SHOWCASE: Optional — architecture diagram or visual of the 5-window system -->
-<!-- ![Architecture](your-arch-url) -->
-
-A Rust backend that speaks directly to the Windows shell.
-
-Global hooks intercepting keys before Windows sees them.
-WASAPI capturing system audio in real-time.
-COM controlling your media sessions.
-WMI monitoring your hardware.
-
-The whole thing sleeps when you don't need it.
-The audio visualizer pauses when nothing's playing.
-The cursor monitor hides when the dock is gone.
-Thumbnails only refresh on focus.
-
-It's fast because it has to be.
-
----
-
-<!-- SHOWCASE: Full-width cinematic video or GIF montage -->
-<!-- ![Bloom Montage](your-montage-url) -->
-
----
-
-## 🛡️ Microsoft Defender
-
-Some users may see a Microsoft Defender warning when installing Bloom.
-
-The executable was submitted directly to Microsoft for analysis. Microsoft reviewed the file and confirmed that it **does not meet their criteria for malware or potentially unwanted applications**, and **the detection has been removed**.
-
-<p align="center">
-  <img width="800" alt="Microsoft Security Intelligence" src="https://github.com/user-attachments/assets/67ddddde-9c68-4338-a0f2-c5645e416514" />
-</p>
-
-<details>
-<summary>Still seeing the detection?</summary>
-
-Your system may still have the previous Defender signature cached. Microsoft recommends updating your Defender security intelligence.
-
-Open **Command Prompt as Administrator** and run:
-
-```cmd
-cd "C:\Program Files\Windows Defender"
-MpCmdRun.exe -removedefinitions -dynamicsignatures
-MpCmdRun.exe -SignatureUpdate
-```
-
-</details>
-
-## Get It Running
-
-**Download** the latest build from [Releases](https://github.com/SehajveerSingh2005/bloom/releases/latest).
-
-Or build from source:
+Necesitas [Rust](https://rustup.rs/), [Bun](https://bun.sh/) y las Build Tools de Visual Studio.
 
 ```bash
-git clone https://github.com/SehajveerSingh2005/bloom.git
-cd bloom
+git clone https://github.com/hectoormv/nebulosa.git
+cd nebulosa
 bun install
-bun run tauri dev
+bun run tauri dev     # para probar
+bun run tauri build   # para crear el instalador
 ```
 
-You'll need [Rust](https://rustup.rs/) and [Bun](https://bun.sh/). That's it.
-
----
-
-## Contributing
-
-Bloom is open source.
-Found a bug? Open an issue.
-Have an idea? Open a feature request first — we'll agree on the approach before you write code. See [CONTRIBUTING.md](CONTRIBUTING.md).
-Want to just say it's cool? A star goes a long way.
-
-## Keep it blooming
-
-Bloom runs on spring physics. I run on coffee.
-
-[Buy me a coffee ↗](https://buymeacoffee.com/sehaz)
-
-Licensed under [GPLv3](LICENSE).
+Cada push a `main` compila, firma y publica una versión nueva automáticamente con GitHub Actions.
 
 ---
 
 <div align="center">
 
-**Your desktop is waiting.**
+Creado por **[hvalles](https://github.com/hectoormv)**
+
+<sub>Nebulosa parte de <a href="https://github.com/little-systems/bloom">Bloom</a> de Sehajveer Singh y se distribuye bajo la licencia <a href="LICENSE">GPL-3.0</a>.</sub>
 
 </div>
-
-## Translations
-
-Help bring Bloom to your language—no coding needed. See [the translation guide](TRANSLATING.md). Partial translations are welcome; untranslated messages use English.
