@@ -68,12 +68,6 @@ bun run tauri build   # para crear el instalador
 
 Cada push a `main` compila, firma y publica una versión nueva automáticamente con GitHub Actions.
 
----
+## Licencia
 
-<div align="center">
-
-Creado por **[hvalles](https://github.com/hectoormv)**
-
-<sub>Nebulosa parte de <a href="https://github.com/little-systems/bloom">Bloom</a> de Sehajveer Singh y se distribuye bajo la licencia <a href="LICENSE">GPL-3.0</a>.</sub>
-
-</div>
+[GPL-3.0](LICENSE) © 2026 Héctor Valles · basado en [Bloom](https://github.com/little-systems/bloom) © Sehajveer Singh
